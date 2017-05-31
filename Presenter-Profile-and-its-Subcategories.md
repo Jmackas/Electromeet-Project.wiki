@@ -1,5 +1,6 @@
 
- <h1>Presenter Profile and its Subcategories:</h1>
+<strike> 
+<h1>Presenter Profile and its Subcategories:</h1>
  <br>
  <h2>Presenter Profile:</h2>
  <strong><a
@@ -60,3 +61,4 @@ Access Key Now</span> leads to nowhere on the original website as well.
   </li>
  </ul>
 </span><br>
+</strike>
