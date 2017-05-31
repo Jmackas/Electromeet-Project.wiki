@@ -36,7 +36,7 @@ Access Key Now</span> leads to nowhere on the original website as well.
  <ul>
   <li>This displays the same text on the original Electromeet website.
   </li>
-  <li>I've embedded an iFrame time application from <a href="https://www.timeanddate.com/worldclock/nigeria/lagos">timeanddate.com</a> which provides a real-time update of the current United Kingdom time.&nbsp;
+  <li>I've embedded an iframe time application from <a href="https://www.timeanddate.com/worldclock/nigeria/lagos">timeanddate.com</a> which provides a real-time update of the current United Kingdom time.&nbsp;
   </li>
   <ul>
    <li>An issue transpiring is how the iframe is apparently "unauthenticated", and it requires user action to enable it:</li>
