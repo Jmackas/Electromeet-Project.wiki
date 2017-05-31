@@ -2,8 +2,8 @@
  <h1>Presenter Profile and its Subcategories:</h1>
  <br>
  <h2>Presenter Profile:</h2>
- <p><strong><a
- href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/presenter_profile.html">Page</a></strong></p>
+ <strong><a
+ href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/presenter_profile.html">Page</a></strong>
  <ul>
   <li>This displays the list of links that are also on the presenter's account.&nbsp;</li>
   <li>I've changed it to display the links as an array of 5 orange blocks that the user can click on.&nbsp;</li>
@@ -12,9 +12,9 @@
  </ul>
  <br>
  <h2>Updating Profile:</h2>
- <span style="font-weight: bold;"><a
+ <strong><a
  href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/update_details.html">Page</a><br>
-</span>
+</strong>
  <ul>
   <li>This displays a list of inputs that allow the user to change their login details and password.</li>
   <li>None of it is functional, but the front end is customised appropriately.
@@ -22,7 +22,7 @@
  </ul>
  <br>
  <h2>Request New Access Keys:</h2>
- <a style="font-weight: bold;" href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/generate_keys.html">Page</a><br>
+ <a href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/generate_keys.html"><strong>Page</strong></a><br>
  <ul>
   <li>This displays the same text on the original Electromeet website, but the <span style="font-style: italic;">Generate
 Access Key Now</span> button leads nowhere.</li>
@@ -32,7 +32,7 @@ Access Key Now</span> leads to nowhere on the original website as well.
  </ul>
  <br>
  <h2>Session Recordings:</h2>
- <a style="font-weight: bold;" href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/session_recordings.html">Page</a><br>
+ <a href="https://jmackas.github.io/Electromeet-Project/main/presenter_profile/session_recordings.html"><strong>Page</strong></a><br>
  <ul>
   <li>This displays the same text on the original Electromeet website.
   </li>
