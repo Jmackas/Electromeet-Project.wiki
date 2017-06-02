@@ -1,4 +1,4 @@
-<h1>02 June 2017 - PayPal Integration</h1>
+<h1>02-Jun-2017 - PayPal Integration</h1>
 
 <p>I've created an account on PayPal and utilised the <a href="https://developer.paypal.com/docs/integration/direct/express-checkout/integration-jsv4/add-paypal-button/">development ability they offer</a>. I have created a test button <a href="https://jmackas.github.io/Electromeet-Project/test_files/paying_for_electromeet.html">here</a> testing its potential.</p>
 
