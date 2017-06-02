@@ -1,4 +1,4 @@
-<h1>Update 02-June-2017:</h1>
+<h1>Update - 02-June-2017:</h1>
 
 <p>I've created an account on PayPal and utilised the development ability they offer. I have created a test button <a href="https://jmackas.github.io/Electromeet-Project/test_files/paying_for_electromeet.html" target="_blank">here</a> testing its potential.</p>
 
